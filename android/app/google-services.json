@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "248861425627",
+    "project_id": "nurse-app-9f535",
+    "storage_bucket": "nurse-app-9f535.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:248861425627:android:b07d8647a74319564331fe",
+        "android_client_info": {
+          "package_name": "com.example.nurseapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "248861425627-3toqpdq5cajnso2pmv3q2bkrhgq4a6ib.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDB7HzaToG4lXZuNwKaXKvJo6ZD3xTfSyc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "248861425627-3toqpdq5cajnso2pmv3q2bkrhgq4a6ib.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
